@@ -16,7 +16,7 @@ for i in range(3):
     print(greet("Friend"))
 
 def add(a, b):
-    print(f"The sum is {a + b}")
+    return a + b
 
 # Example usage:
 add(2, 3)
