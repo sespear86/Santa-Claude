@@ -1,0 +1,9 @@
+## 2025 Updates on Multi-Agent Best Practices (Hybrid Focus)
+- Match architecture to the task: Use hybrid setups (mix centralized "boss" agents for planning with decentralized "team" ones for execution) for balance—simple for small tasks, fault-tolerant for big ones like our gratitude app.
+- Define clear roles: Give each agent a specific job (e.g., Researcher gathers data, Critic checks quality) to avoid overlaps, like assigning seats in a classroom group.
+- Enable communication: Use standard formats (e.g., JSON messages) for agents to "chat" directly or via shared memory—add security like encryption to prevent mix-ups.
+- Build for scalability: Start small, add agents without crashes; use tools like consensus (group voting) to handle growth, keeping costs low with local LLMs.
+- Add safety and testing: Include fail-safes (e.g., timeouts if stuck), human oversight (you pausing the swarm), and simulations to test teams—like practice runs before a play.
+- Incorporate feedback loops: Have agents learn from each other (e.g., a Critic refines outputs) with memory sharing for better results over time.
+- Hybrid trends in 2025: Combine LLMs with graphs (e.g., LangGraph for workflows) or reinforcement learning for smarter decisions; frameworks like CrewAI for roles, AutoGen for modular teams—prefer open-source to stay under budget.
+- Continuous improvement: Version everything (prompts, tools), evaluate with real tests (30+ cases), and use traces (logs) to fix issues iteratively.
